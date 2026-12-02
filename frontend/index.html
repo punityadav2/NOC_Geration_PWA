@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+  <title>NOC Generation System</title>
+
+  <meta name="theme-color" content="#123456">
+  <link rel="manifest" href="./manifest.json">
+
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f3f4f6;
+    }
+
+    header {
+      padding: 14px;
+      background: #123456;
+      color: white;
+      text-align: center;
+    }
+
+    main {
+      height: calc(100dvh - 65px);
+    }
+
+    iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+      background: white;
+    }
+
+    .fallback {
+      padding: 14px;
+      text-align: center;
+    }
+
+    .fallback a {
+      display: inline-block;
+      padding: 12px 20px;
+      background: #123456;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h3>NOC Generation System</h3>
+  </header>
+
+  <main>
+    <iframe
+      src="https://script.google.com/macros/s/AKfycbxoDmxlzUYbMiL2NGjtsYZSSEfeF63PoTG-leKpRrUVFl0jPNYXOLWMH4ZlDnLhhPvs/exec"
+      title="NOC Application"
+      allow="camera">
+    </iframe>
+  </main>
+
+  <div class="fallback">
+    <p>If the application does not load, open it directly:</p>
+    <a href="https://script.google.com/macros/s/AKfycbxoDmxlzUYbMiL2NGjtsYZSSEfeF63PoTG-leKpRrUVFl0jPNYXOLWMH4ZlDnLhhPvs/exec"
+       target="_blank" rel="noopener">
+      Open NOC Application
+    </a>
+  </div>
+
+  <script>
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./sw.js");
+      });
+    }
+  </script>
+</body>
+</html>
